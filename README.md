@@ -1,0 +1,1 @@
+Project ini mengimplementasikan AI chatbot sederhana menggunakan Gemini API. Sistem menerima input teks dari pengguna melalui antarmuka web, mengirimkan data tersebut ke server menggunakan metode POST, lalu memprosesnya menggunakan model AI berbasis NLP untuk menghasilkan respon otomatis.
